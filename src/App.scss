@@ -1,0 +1,24 @@
+// 1. Google Font ka import sabse top par hona chahiye
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&display=swap');
+
+// 2. Baqi files ke imports
+@import "./scss/bootstrap";
+@import "./scss/auth";
+@import "./scss/screen-loader";
+@import "./scss/dashboard-card";
+
+// 3. Puri website par font apply karne ke liye universal selector
+* {
+  font-family: "Inter", sans-serif;
+  box-sizing: border-box; // Optional: layout spacing ke liye behtar rehta hai
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1 0 auto;
+}
